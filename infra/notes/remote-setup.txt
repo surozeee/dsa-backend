@@ -1,0 +1,2 @@
+Target GitHub owner is jojolapatech. Local pushes used surozeee while jojolapatech account permissions were unavailable.
+Transfer remotes with: git remote set-url origin https://github.com/jojolapatech/<repo>.git
