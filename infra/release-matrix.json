@@ -1,0 +1,11 @@
+{
+  "product": "daily-stock-analysis",
+  "repos": {
+    "backend": "dsa-backend",
+    "web": "dsa-web",
+    "desktop": "dsa-desktop",
+    "android": "dsa-android",
+    "ios": "dsa-ios"
+  },
+  "api_contract_tag": "api-contract-1.0.0"
+}

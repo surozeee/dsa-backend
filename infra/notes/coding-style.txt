@@ -1,0 +1,4 @@
+English-only user facing text, logs, and commit messages.
+One-line comments above non-obvious methods; avoid banner blocks in new code.
+No Co-authored-by trailers in commits.
+Keep TODO notes on the same line as the related symbol when needed.

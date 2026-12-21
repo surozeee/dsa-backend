@@ -1,0 +1,47 @@
+name: backend-ci
+on:
+  push:
+    branches: [main, development]
+  pull_request:
+    branches: [development, main]
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q -m "not network" --maxfail=3
+  django-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r django-core/requirements.txt
+      - working-directory: django-core
+        run: python manage.py check
+  contract-export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pyyaml
+      - run: python scripts/export_openapi.py
+      - run: test -f contracts/openapi/dsa-v1.yaml
+  kotlin-edge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: gradle/actions/setup-gradle@v4
+      - working-directory: kotlin-edge
+        run: gradle :edge-api:test --no-daemon
