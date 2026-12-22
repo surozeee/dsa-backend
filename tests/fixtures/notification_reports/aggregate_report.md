@@ -1,21 +1,21 @@
-# A股智能分析日报
+# Daily equity analysis digest
 
-## 今日结论
+## Summary
 
-- 市场风险偏好回升，短线资金偏向高股息与 AI 算力。
-- 默认仍发送完整报告，本样例用于验证不同通知渠道的格式化保真。
+- Risk appetite improved; flows favor dividend names and AI infrastructure.
+- Full reports remain the default; this fixture validates channel formatting.
 
-| 股票 | 信号 | 建议 |
+| Symbol | Signal | Stance |
 | --- | --- | --- |
-| 600519 | 趋势强势 | 逢低关注 |
-| AAPL | 震荡整理 | 等待放量 |
+| 600519 | Uptrend | Buy dips |
+| AAPL | Range | Wait for volume |
 
-## 风险提示
+## Risk note
 
-> 样例不构成投资建议。
+> Sample only; not investment advice.
 
 ```text
 volume_signal = "watch"
 ```
 
-[查看完整报告](https://example.com/reports/daily-stock-analysis)
+[Full report](https://example.com/reports/daily-stock-analysis)

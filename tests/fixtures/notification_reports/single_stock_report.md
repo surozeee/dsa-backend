@@ -1,18 +1,18 @@
-# 贵州茅台 600519 分析报告
+# Kweichow Moutai 600519 analysis
 
-## 核心判断
+## Core view
 
-- 技术面：均线多头排列，成交量温和放大。
-- 基本面：盈利质量稳定，估值处于历史中位附近。
+- Technical: moving averages aligned; volume expanding gradually.
+- Fundamental: earnings quality stable; valuation near historical median.
 
-| 指标 | 当前值 | 解释 |
+| Metric | Value | Note |
 | --- | --- | --- |
-| RSI | 58 | 中性偏强 |
-| MACD | 金叉 | 动能改善 |
+| RSI | 58 | Neutral to strong |
+| MACD | Golden cross | Momentum improving |
 
-## 操作计划
+## Action plan
 
-1. 回踩关键均线不破时观察。
-2. 跌破风控位时降低仓位。
+1. Watch pullbacks to the key moving average.
+2. Reduce exposure if risk level is breached.
 
 `risk_level = medium`

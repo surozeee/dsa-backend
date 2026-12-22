@@ -1,17 +1,17 @@
-# 大盘复盘
+# Market review
 
-## 指数表现
+## Index moves
 
-| 指数 | 涨跌幅 | 量能 |
+| Index | Change | Volume |
 | --- | --- | --- |
-| 上证指数 | +0.8% | 放量 |
-| 创业板指 | -0.2% | 缩量 |
+| SSE Composite | +0.8% | Higher |
+| ChiNext | -0.2% | Lower |
 
-## 资金方向
+## Flows
 
-- 北向资金小幅净流入。
-- 高股息、半导体、消费电子轮动活跃。
+- Northbound flows slightly positive.
+- Dividend, semiconductor, and consumer electronics rotations active.
 
-## 明日观察
+## Watchlist for tomorrow
 
-关注成交额能否维持在万亿附近，以及权重板块是否继续承接。
+Track whether turnover stays above the trillion-yuan mark and whether large caps keep supporting the tape.
