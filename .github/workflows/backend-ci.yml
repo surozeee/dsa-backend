@@ -34,6 +34,10 @@ jobs:
       - run: pip install -r requirements.txt pyyaml
       - run: python scripts/export_openapi.py
       - run: test -f contracts/openapi/dsa-v1.yaml
+      - run: python scripts/check_markdown_policy.py
+      - run: python scripts/check_repo_english.py
+      - run: python scripts/check_english_logs.py
+      - run: python scripts/check_default_locale.py
   kotlin-edge:
     runs-on: ubuntu-latest
     steps:
